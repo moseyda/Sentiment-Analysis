@@ -1,0 +1,4 @@
+Stage,Features,Accuracy,Training Time (s)
+Baseline TF-IDF,20000,0.9011,0.40457987785339355
+Chi-Square Feature Selection,5000,0.8913,0.3648533821105957
+Chi-Square + PCA,300,0.8763,0.35921764373779297
