@@ -6,7 +6,7 @@ meaningful patterns from large-scale text data using traditional NLP techniques
 and machine learning classifiers.
 
 The work is applying text preprocessing, feature engineering, visual analytics, model comparison,
-and result interpretation.
+dimensionality reduction, and result interpretation.
 
 ---
 
@@ -82,6 +82,33 @@ the strengths and limitations of different learning approaches.
 
 ---
 
+## Dimensionality Reduction
+
+To improve computational efficiency and explore feature compression, dimensionality
+reduction techniques are applied:
+
+- **Chi-Square Feature Selection**: Reduces the feature space from 20,000 to 5,000
+  by selecting the most discriminative features based on statistical dependence
+  with the target labels.
+
+- **Principal Component Analysis (PCA)**: Further compresses the feature space to
+  300 components, capturing approximately 33.8% of the variance while maintaining
+  87.63% accuracy.
+
+Results demonstrate that dimensionality reduction significantly reduces training
+time with only a modest drop in accuracy:
+
+| Stage                          | Features | Accuracy | Training Time (s) |
+|--------------------------------|----------|----------|-------------------|
+| Baseline TF-IDF                | 20,000   | 90.11%   | 0.405             |
+| Chi-Square Feature Selection   | 5,000    | 89.13%   | 0.365             |
+| Chi-Square + PCA               | 300      | 87.63%   | 0.359             |
+
+This makes the approach suitable for resource-constrained environments while
+maintaining strong predictive performance.
+
+---
+
 ## Evaluation and Analysis
 
 Model performance is evaluated using the following metrics:
@@ -110,4 +137,5 @@ The project does not require HDP or distributed execution and can be run locally
 ## Execution
 
 Run the notebook `notebooks/01_preprocessing.ipynb` from top to bottom to
-reproduce all preprocessing steps, visualisations, model training, and results.
+reproduce all preprocessing steps, visualisations, model training, dimensionality
+reduction experiments, and results.
