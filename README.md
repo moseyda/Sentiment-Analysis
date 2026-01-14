@@ -16,6 +16,8 @@ The IMDB dataset contains 50,000 movie reviews evenly distributed between
 positive and negative sentiment classes. Reviews are labelled and split into
 training and testing sets using a stratified approach to preserve class balance.
 
+Source: Kaggle at https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews/data
+
 ---
 
 ## Project Structure
